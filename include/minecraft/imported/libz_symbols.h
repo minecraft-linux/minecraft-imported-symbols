@@ -2,6 +2,7 @@
 
 static const char* libz_symbols[] = {
         "deflate",
+        "deflateBound",
         "deflateEnd",
         "deflateInit_",
         "deflateInit2_",
